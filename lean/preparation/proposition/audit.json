@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A cycle through the edge allows size half the order. In the absence of such a cycle a removable perfect matching cannot avoid the edge.",
+      "clause": "source-claim",
+      "conclusion": "The greatest size is half the order in the Hamiltonian case and half the order plus one minus the least leaf count otherwise.",
+      "definitions": "IsLeast ranges over leaf counts of spanning trees containing the edge. IsGreatest ranges over matching sizes avoiding it.",
+      "dependencies": "Uses Mathlib Hamiltonian walks, tree predicates and finite matching sizes. The two extrema are stated with attainment.",
+      "hypotheses": "The simple graph is connected and cubic. The two cases turn on a Hamiltonian cycle through the specific edge.",
+      "nonvacuity": "The complete graph on four vertices and the Petersen graph illustrate the Hamiltonian and non-Hamiltonian cases respectively.",
+      "quantifiers": "For each prescribed edge of every connected cubic graph, the statement specifies a least leaf count and both cases for the matching maximum.",
+      "scope_and_credit": "Proposition 3.4 proves the exact dependence on the prescribed edge and the conditional formula.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9d5b46ddabfff4650e1a5dd6f7c34d7343d2d140ec8801d63bd177e4a309dfc3",
+  "repository": "lean4human/L4H-20261214-061859-2BD9-CubicRemovableMatchingAndSpanningTreeLeaves",
+  "reviewer_operation": "site-review-UhxZd_VirwJaW9dYeP4g6yBF82mwJ5JDznNsp5S70Lo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "For each prescribed edge of every connected cubic graph, the statement specifies a least leaf count and both cases for the matching maximum. IsLeast ranges over leaf counts of spanning trees containing the edge. IsGreatest ranges over matching sizes avoiding it. The simple graph is connected and cubic. The two cases turn on a Hamiltonian cycle through the specific edge. The greatest size is half the order in the Hamiltonian case and half the order plus one minus the least leaf count otherwise. A cycle through the edge allows size half the order. In the absence of such a cycle a removable perfect matching cannot avoid the edge. The complete graph on four vertices and the Petersen graph illustrate the Hamiltonian and non-Hamiltonian cases respectively.",
+  "source_digest": "f64bcfdc213d9e96a3769392dcd5abd872837266aee5fc064c9166830652d34f",
+  "target_id": "proposition"
+}

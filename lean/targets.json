@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-061859-2BD9-CubicRemovableMatchingAndSpanningTreeLeaves",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "cd56af1a95c75af59c6a4f8855c96eb515e949db75e0a16b52bec63db9998c51",
+      "source": {
+        "revision": "bbe35899608c94a24b82dc0bd0486708c300d6b5",
+        "path": "README.md",
+        "sha256": "f64bcfdc213d9e96a3769392dcd5abd872837266aee5fc064c9166830652d34f",
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 6, Proposition 3.4",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $\\ell_f$ be the least leaf count of a spanning tree containing edge $f$ in a connected cubic graph of order $n$. The maximum size avoiding $f$ is $n/2$ if a Hamilton cycle contains $f$, and $n/2+1-\\ell_f$ otherwise.",
+          "title": "Removable matching maxima and spanning tree leaf minima",
+          "value": "This result supplies the precise graph-theoretic assertion stated in proposition 3.4."
+        },
+        "zh": {
+          "statement": "在 $n$ 阶连通三正则图中，设含边 $f$ 的生成树叶数最小值是 $\\ell_f$。若有哈密顿圈经过 $f$，避开 $f$ 的最大可移除匹配大小为 $n/2$，否则为 $n/2+1-\\ell_f$。",
+          "title": "可移除匹配的最大值与生成树叶数的最小值",
+          "value": "该条核对原文给出的图论结论及其量词。"
+        }
+      }
+    }
+  }
 }

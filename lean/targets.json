@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "cd56af1a95c75af59c6a4f8855c96eb515e949db75e0a16b52bec63db9998c51",
-      "source": {
-        "revision": "bbe35899608c94a24b82dc0bd0486708c300d6b5",
-        "path": "README.md",
-        "sha256": "f64bcfdc213d9e96a3769392dcd5abd872837266aee5fc064c9166830652d34f",
-        "authors": [
-          "Hojin Chu",
-          "Shinya Fujita"
-        ],
-        "locator": "Page 6, Proposition 3.4",
-        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026."
-      },
       "reading": {
         "en": {
           "statement": "Let $\\ell_f$ be the least leaf count of a spanning tree containing edge $f$ in a connected cubic graph of order $n$. The maximum size avoiding $f$ is $n/2$ if a Hamilton cycle contains $f$, and $n/2+1-\\ell_f$ otherwise.",
@@ -36,7 +23,44 @@
           "title": "可移除匹配的最大值与生成树叶数的最小值",
           "value": "该条核对原文给出的图论结论及其量词。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Check the exact order threshold and integer rounding in the statement where applicable. A cubic graph with four vertices is the complete graph.",
+        "correspondence": {
+          "conclusion": "Let $\\ell_f$ be the least leaf count of a spanning tree containing edge $f$ in a connected cubic graph of order $n$. The maximum size avoiding $f$ is $n/2$ if a Hamilton cycle contains $f$, and $n/2+1-\\ell_f$ otherwise.",
+          "correspondence": "This result supplies the precise graph-theoretic assertion stated in proposition 3.4.",
+          "definitions": "The selected target file gives the finite graph definitions.",
+          "hypotheses": "Graphs, connectivity and matchings have the scope stated in this result. The order is the number of vertices. The vertex and edge versions of connectivity use their respective deletion rules.",
+          "reviewer": "site-review-UhxZd_VirwJaW9dYeP4g6yBF82mwJ5JDznNsp5S70Lo",
+          "scope": "Page 6, Proposition 3.4",
+          "source_statement": "if f lies"
+        },
+        "dependencies": "Mathlib finite sets, graphs and walks. Multigraph targets label individual edges.",
+        "domains": "Finite vertex sets. Multigraph edge identities and weight domains are explicit where used.",
+        "evidence": {
+          "audit_sha256": "d8f7dfd7bdf223e646a697a801b9443491b6a6ac3541b215583fb3b24533d372",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9d5b46ddabfff4650e1a5dd6f7c34d7343d2d140ec8801d63bd177e4a309dfc3"
+        },
+        "nonvacuity": "Complete and bipartite cubic graphs supply simple finite controls. Larger-order universal claims quantify every graph above the threshold.",
+        "preparer": "site-publication-bbe35899608c94a24b82dc0bd0486708c300d6b5",
+        "reviewer": "site-review-UhxZd_VirwJaW9dYeP4g6yBF82mwJ5JDznNsp5S70Lo",
+        "source_sha256": "f64bcfdc213d9e96a3769392dcd5abd872837266aee5fc064c9166830652d34f",
+        "target_digest": "cd56af1a95c75af59c6a4f8855c96eb515e949db75e0a16b52bec63db9998c51"
+      },
+      "source": {
+        "authors": [
+          "Hojin Chu",
+          "Shinya Fujita"
+        ],
+        "locator": "Page 6, Proposition 3.4",
+        "path": "README.md",
+        "prior_credit": "Hojin Chu and Shinya Fujita, Removable matchings in cubic graphs, arXiv version one, December 2026.",
+        "revision": "bbe35899608c94a24b82dc0bd0486708c300d6b5",
+        "sha256": "f64bcfdc213d9e96a3769392dcd5abd872837266aee5fc064c9166830652d34f"
+      },
+      "state": "ready",
+      "target_digest": "cd56af1a95c75af59c6a4f8855c96eb515e949db75e0a16b52bec63db9998c51"
     }
   }
 }
